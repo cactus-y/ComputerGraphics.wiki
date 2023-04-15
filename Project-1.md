@@ -14,7 +14,7 @@ NumPy, PyOpenGL, glfw, and PyGLM were used.
 
 4. *[Projection mode change](#projection-mode)*: perspective ↔ orthogonal projection (press ‘v’ key)
 
-5. *[Draw grid lines](#drawing-grid-lines-and-cube)*
+5. *[Draw grid lines](#drawing-grid-lines-and-cube)*: draw white grid lines on x-z plane
 
 ## Introduction
 
