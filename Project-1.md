@@ -6,15 +6,15 @@ NumPy, PyOpenGL, glfw, and PyGLM were used.
 
 ************************Requirements************************
 
-*[Orbit](Project%201%201597bcd5d92d4b3d97736242be60c226.md)*: camera orbit around the target point
+1. *[Orbit](#orbit)*: camera orbit around the target point
 
-*[Pan](Project%201%201597bcd5d92d4b3d97736242be60c226.md)*: move both camera and target point along u-axis and v-axis
+2. *[Pan](#pan)*: move both camera and target point along u-axis and v-axis
 
-*[Zoom](Project%201%201597bcd5d92d4b3d97736242be60c226.md)*: move camera forward/backward along w-axis (only for perspective projection)
+3. *[Zoom](#zoom)*: move camera forward/backward along w-axis (only for perspective projection)
 
-*[Projection mode change](Project%201%201597bcd5d92d4b3d97736242be60c226.md)*: perspective ↔ orthogonal projection (press ‘v’ key)
+4. *[Projection mode change](#projection-mode)*: perspective ↔ orthogonal projection (press ‘v’ key)
 
-*[Draw grid lines](Project%201%201597bcd5d92d4b3d97736242be60c226.md)*
+5. *[Draw grid lines](#drawing-grid-lines-and-cube)*
 
 **Introduction**
 
