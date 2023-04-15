@@ -4,7 +4,7 @@ For the Project 1, I have implemented a basic OpenGL viewer.
 
 NumPy, PyOpenGL, glfw, and PyGLM were used.
 
-### Requirements
+**Requirements**
 
 1. *[Orbit](#orbit)*: camera orbit around the target point
 
