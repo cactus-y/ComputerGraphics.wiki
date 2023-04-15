@@ -1,6 +1,4 @@
-# Computer Graphics
-
-# CSE4020
+# Computer Graphics (CSE4020)
 
 This page is ComputerGraphics(CSE4020) course wiki.
 
