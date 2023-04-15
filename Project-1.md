@@ -4,7 +4,7 @@ For the Project 1, I have implemented a basic OpenGL viewer.
 
 NumPy, PyOpenGL, glfw, and PyGLM were used.
 
-************************Requirements************************
+### Requirements
 
 1. *[Orbit](#orbit)*: camera orbit around the target point
 
@@ -16,7 +16,7 @@ NumPy, PyOpenGL, glfw, and PyGLM were used.
 
 5. *[Draw grid lines](#drawing-grid-lines-and-cube)*
 
-**Introduction**
+## Introduction
 
 For this project, many global variables were used because some variables cannot be passed to some functions (like callback functions). These global variables are used in my project:
 
@@ -66,7 +66,7 @@ g_zoom = 1.0
 
 `g_zoom` saves the scale factor. This will be multiplied by the `g_dist`. That value will be the radius of the sphere, camera’s orbit around the target point. 
 
-**********[Orbit](Project%201%201597bcd5d92d4b3d97736242be60c226.md)**********
+## Orbit
 
 - When the mouse left button is pressed, change `g_mouse_left` to True, and save the current cursor position into `g_last_x` and `g_last_y` in `mouse_button_callback` function.
 - `cursor_callback` function calculates the azimuth angle and elevation angle if the mouse button is kept pressed. It calculates x changes(`delta_x`) and y changes(`delta_y`) and applies sensitivity (0.5 in this code). These values are added to `g_azimuth` and `g_elevation`. Finally, `g_last_x` and `g_last_y` are updated to the current x position and y position of the cursor.
@@ -82,13 +82,13 @@ g_cam_pos.z = g_target.z + g_zoom * g_dist * np.cos(np.radians(g_elevation)) * n
 
 - Finally, view matrix V is calculated by `glm.lookAt(g_cam_pos, g_target, g_v_vec)`
 
-******[Pan](Project%201%201597bcd5d92d4b3d97736242be60c226.md)******
+## Pan
 
 - Similarly, when the mouse right button is pressed, change `g_mouse_right` to True, and save the current cursor position into `g_last_x` and `g_last_y` in `mouse_button_callback` function.
 - `cursor_callback` function calculates `delta_x` and `delta_y` and they are multiplied by 0.05. After that, these are multiplied by `g_u_vec` and `g_v_vec` respectively (move along u-vector and v-vector). These results are added into both `g_cam_pos` and `g_target`. Finally, `g_last_x` and `g_last_y` are updated to the current x and y positions of the cursor.
 - Inside the `main` function, V matrix is updated according to the changed camera position and target point.
 
-********[Zoom](Project%201%201597bcd5d92d4b3d97736242be60c226.md)********
+## Zoom
 
 - `scroll_callback` function receives the `xoffset` and `yoffset` when the mouse wheel is scrolled. If `g_zoom - (offset * 0.1)` is less than 0.001, `g_zoom` is fixed to 0.001, which means this is the maximum zoom-in scale. Otherwise, `g_zoom = g_zoom - offset*0.1`(decreasing `g_zoom` means zoom-in).
 - Because the radius of the camera orbit is `g_zoom * g_dist`, camera will move forward along w-axis when it is zoomed-in.
@@ -97,11 +97,11 @@ g_cam_pos.z = g_target.z + g_zoom * g_dist * np.cos(np.radians(g_elevation)) * n
     ** In Blender, when the camera zoomed-in at maximum scale, camera cannot be panned, so I checked the `g_zoom` value in the panning code.
     
 
-************************************[Projection Mode](Project%201%201597bcd5d92d4b3d97736242be60c226.md)************************************
+## Projection Mode
 
 - When the key ‘v’ is pressed, `key_callback` catches the keyboard input and change the `g_persp` and `g_ortho` values.
 
-******************[Drawing grid lines and cube](Project%201%201597bcd5d92d4b3d97736242be60c226.md)******************
+## Drawing grid lines and cube
 
 - To see the changes, I drew white grid lines, red x-axis, green z-axis, and a cube.
 - Each grid was 0.1, and those lines were in range of -3 ≤ x ≤ 3 and -3 ≤ z ≤ 3.
